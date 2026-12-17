@@ -80,6 +80,9 @@ im Lead. Seiten-Neuladen startet frisch.
 
 ## Bewerbungen (Leadtable)
 
+
+**Seit 17.12.2026:** Bewerbungen gehen nicht mehr direkt an die Lead Table, sondern zuerst an den Ländle Kompass (Adresse je Stelle in `index.html`, dort unter „Stelle → Einrichtung“ zu sehen). Erst nach der Prüfung im Kompass gehen sie an den Kunden bzw. in die Lead Table. Der Text unten beschreibt die frühere direkte Anbindung.
+
 Jede abgeschlossene Bewerbung wird per Webhook an die **Leadtable-Kachel** der CNC
 Fertigungs GmbH gesendet. Felder u. a.: `name` (ein Feld, Vorname + Nachname),
 `email`, `telefon`, `stelle`, `erfahrung`, `cnc_erfahrung`, `technik`, `schicht`, `standort`,
